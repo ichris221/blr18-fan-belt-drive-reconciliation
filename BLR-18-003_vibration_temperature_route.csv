@@ -1,0 +1,242 @@
+route_id,reading_date,fan_tag,motor_tag,component,measurement_axis,measurement_type,unit,value,route_speed_rpm,analyst_flag,upload_batch,notes
+VT-0325-18A-DE-H,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,horizontal,vibration velocity,mm/s,4.98,910,normal,VB-APR-A,routine route
+VT-0325-18A-DE-V,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,vertical,vibration velocity,mm/s,5.58,910,normal,VB-APR-A,routine route
+VT-0325-18A-DE-A,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,axial,vibration velocity,mm/s,5.17,910,normal,VB-APR-A,routine route
+TT-0325-18A-fan_DE_bearing,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,not directional,bearing temperature,degC,77.0,910,normal,VB-APR-A,routine route
+VT-0325-18A-NDE-H,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,horizontal,vibration velocity,mm/s,5.36,910,normal,VB-APR-A,routine route
+VT-0325-18A-NDE-V,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,vertical,vibration velocity,mm/s,5.37,910,normal,VB-APR-A,routine route
+VT-0325-18A-NDE-A,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,axial,vibration velocity,mm/s,5.35,910,normal,VB-APR-A,routine route
+TT-0325-18A-fan_NDE_bearing,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,not directional,bearing temperature,degC,78.9,910,normal,VB-APR-A,routine route
+VT-0325-18A-motor-H,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,horizontal,vibration velocity,mm/s,5.08,910,normal,VB-APR-A,routine route
+VT-0325-18A-motor-V,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,vertical,vibration velocity,mm/s,5.07,910,normal,VB-APR-A,routine route
+VT-0325-18A-motor-A,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,axial,vibration velocity,mm/s,5.61,910,normal,VB-APR-A,routine route
+TT-0325-18A-motor_DE_bearing,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,not directional,bearing temperature,degC,77.9,910,normal,VB-APR-A,routine route
+VT-0325-18A-motor-H,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,horizontal,vibration velocity,mm/s,5.59,910,normal,VB-APR-A,routine route
+VT-0325-18A-motor-V,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,vertical,vibration velocity,mm/s,5.73,910,normal,VB-APR-A,routine route
+VT-0325-18A-motor-A,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,axial,vibration velocity,mm/s,5.83,910,normal,VB-APR-A,routine route
+TT-0325-18A-motor_NDE_bearing,2026-03-25,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,not directional,bearing temperature,degC,82.6,910,normal,VB-APR-A,routine route
+VT-0325-18B-DE-H,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,horizontal,vibration velocity,mm/s,3.04,865,normal,VB-APR-A,routine route
+VT-0325-18B-DE-V,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,vertical,vibration velocity,mm/s,3.05,865,normal,VB-APR-A,routine route
+VT-0325-18B-DE-A,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,axial,vibration velocity,mm/s,3.67,865,normal,VB-APR-A,routine route
+TT-0325-18B-fan_DE_bearing,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,not directional,bearing temperature,degC,70.8,865,normal,VB-APR-A,routine route
+VT-0325-18B-NDE-H,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,horizontal,vibration velocity,mm/s,3.0,865,normal,VB-APR-A,routine route
+VT-0325-18B-NDE-V,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,vertical,vibration velocity,mm/s,3.6,865,normal,VB-APR-A,routine route
+VT-0325-18B-NDE-A,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,axial,vibration velocity,mm/s,3.84,865,normal,VB-APR-A,routine route
+TT-0325-18B-fan_NDE_bearing,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,not directional,bearing temperature,degC,72.8,865,normal,VB-APR-A,routine route
+VT-0325-18B-motor-H,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,horizontal,vibration velocity,mm/s,3.02,865,normal,VB-APR-A,routine route
+VT-0325-18B-motor-V,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,vertical,vibration velocity,mm/s,3.12,865,normal,VB-APR-A,routine route
+VT-0325-18B-motor-A,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,axial,vibration velocity,mm/s,2.76,865,normal,VB-APR-A,routine route
+TT-0325-18B-motor_DE_bearing,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,not directional,bearing temperature,degC,73.8,865,normal,VB-APR-A,routine route
+VT-0325-18B-motor-H,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,horizontal,vibration velocity,mm/s,3.03,865,normal,VB-APR-A,routine route
+VT-0325-18B-motor-V,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,vertical,vibration velocity,mm/s,3.66,865,normal,VB-APR-A,routine route
+VT-0325-18B-motor-A,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,axial,vibration velocity,mm/s,3.42,865,normal,VB-APR-A,routine route
+TT-0325-18B-motor_NDE_bearing,2026-03-25,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,not directional,bearing temperature,degC,71.0,865,normal,VB-APR-A,routine route
+VT-0325-18C-DE-H,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,horizontal,vibration velocity,mm/s,3.01,822,normal,VB-APR-A,routine route
+VT-0325-18C-DE-V,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,vertical,vibration velocity,mm/s,3.38,822,normal,VB-APR-A,routine route
+VT-0325-18C-DE-A,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,axial,vibration velocity,mm/s,3.1,822,normal,VB-APR-A,routine route
+TT-0325-18C-fan_DE_bearing,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,not directional,bearing temperature,degC,63.8,822,normal,VB-APR-A,routine route
+VT-0325-18C-NDE-H,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,horizontal,vibration velocity,mm/s,2.49,822,normal,VB-APR-A,routine route
+VT-0325-18C-NDE-V,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,vertical,vibration velocity,mm/s,2.95,822,normal,VB-APR-A,routine route
+VT-0325-18C-NDE-A,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,axial,vibration velocity,mm/s,3.5,822,normal,VB-APR-A,routine route
+TT-0325-18C-fan_NDE_bearing,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,not directional,bearing temperature,degC,62.6,822,normal,VB-APR-A,routine route
+VT-0325-18C-motor-H,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,horizontal,vibration velocity,mm/s,3.2,822,normal,VB-APR-A,routine route
+VT-0325-18C-motor-V,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,vertical,vibration velocity,mm/s,3.14,822,normal,VB-APR-A,routine route
+VT-0325-18C-motor-A,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,axial,vibration velocity,mm/s,2.55,822,normal,VB-APR-A,routine route
+TT-0325-18C-motor_DE_bearing,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,not directional,bearing temperature,degC,63.1,822,normal,VB-APR-A,routine route
+VT-0325-18C-motor-H,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,horizontal,vibration velocity,mm/s,3.21,822,normal,VB-APR-A,routine route
+VT-0325-18C-motor-V,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,vertical,vibration velocity,mm/s,2.9,822,normal,VB-APR-A,routine route
+VT-0325-18C-motor-A,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,axial,vibration velocity,mm/s,2.86,822,normal,VB-APR-A,routine route
+TT-0325-18C-motor_NDE_bearing,2026-03-25,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,not directional,bearing temperature,degC,65.1,822,normal,VB-APR-A,routine route
+VT-0408-18A-DE-H,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,horizontal,vibration velocity,mm/s,4.88,910,normal,VB-APR-A,routine route
+VT-0408-18A-DE-V,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,vertical,vibration velocity,mm/s,5.63,910,normal,VB-APR-A,routine route
+VT-0408-18A-DE-A,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,axial,vibration velocity,mm/s,5.49,910,normal,VB-APR-A,routine route
+TT-0408-18A-fan_DE_bearing,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,not directional,bearing temperature,degC,79.5,910,normal,VB-APR-A,routine route
+VT-0408-18A-NDE-H,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,horizontal,vibration velocity,mm/s,5.17,910,normal,VB-APR-A,routine route
+VT-0408-18A-NDE-V,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,vertical,vibration velocity,mm/s,5.76,910,normal,VB-APR-A,routine route
+VT-0408-18A-NDE-A,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,axial,vibration velocity,mm/s,5.78,910,normal,VB-APR-A,routine route
+TT-0408-18A-fan_NDE_bearing,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,not directional,bearing temperature,degC,79.6,910,normal,VB-APR-A,routine route
+VT-0408-18A-motor-H,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,horizontal,vibration velocity,mm/s,4.86,910,normal,VB-APR-A,routine route
+VT-0408-18A-motor-V,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,vertical,vibration velocity,mm/s,4.93,910,normal,VB-APR-A,routine route
+VT-0408-18A-motor-A,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,axial,vibration velocity,mm/s,4.94,910,normal,VB-APR-A,routine route
+TT-0408-18A-motor_DE_bearing,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,not directional,bearing temperature,degC,76.1,910,normal,VB-APR-A,routine route
+VT-0408-18A-motor-H,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,horizontal,vibration velocity,mm/s,5.56,910,normal,VB-APR-A,routine route
+VT-0408-18A-motor-V,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,vertical,vibration velocity,mm/s,5.43,910,normal,VB-APR-A,routine route
+VT-0408-18A-motor-A,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,axial,vibration velocity,mm/s,5.0,910,normal,VB-APR-A,routine route
+TT-0408-18A-motor_NDE_bearing,2026-04-08,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,not directional,bearing temperature,degC,82.3,910,normal,VB-APR-A,routine route
+VT-0408-18B-DE-H,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,horizontal,vibration velocity,mm/s,3.54,865,normal,VB-APR-A,routine route
+VT-0408-18B-DE-V,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,vertical,vibration velocity,mm/s,3.74,865,normal,VB-APR-A,routine route
+VT-0408-18B-DE-A,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,axial,vibration velocity,mm/s,3.77,865,normal,VB-APR-A,routine route
+TT-0408-18B-fan_DE_bearing,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,not directional,bearing temperature,degC,71.6,865,normal,VB-APR-A,routine route
+VT-0408-18B-NDE-H,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,horizontal,vibration velocity,mm/s,3.41,865,normal,VB-APR-A,routine route
+VT-0408-18B-NDE-V,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,vertical,vibration velocity,mm/s,3.98,865,normal,VB-APR-A,routine route
+VT-0408-18B-NDE-A,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,axial,vibration velocity,mm/s,2.92,865,normal,VB-APR-A,routine route
+TT-0408-18B-fan_NDE_bearing,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,not directional,bearing temperature,degC,71.7,865,normal,VB-APR-A,routine route
+VT-0408-18B-motor-H,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,horizontal,vibration velocity,mm/s,3.86,865,normal,VB-APR-A,routine route
+VT-0408-18B-motor-V,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,vertical,vibration velocity,mm/s,3.35,865,normal,VB-APR-A,routine route
+VT-0408-18B-motor-A,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,axial,vibration velocity,mm/s,3.77,865,normal,VB-APR-A,routine route
+TT-0408-18B-motor_DE_bearing,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,not directional,bearing temperature,degC,67.9,865,normal,VB-APR-A,routine route
+VT-0408-18B-motor-H,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,horizontal,vibration velocity,mm/s,3.27,865,normal,VB-APR-A,routine route
+VT-0408-18B-motor-V,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,vertical,vibration velocity,mm/s,3.09,865,normal,VB-APR-A,routine route
+VT-0408-18B-motor-A,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,axial,vibration velocity,mm/s,3.25,865,normal,VB-APR-A,routine route
+TT-0408-18B-motor_NDE_bearing,2026-04-08,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,not directional,bearing temperature,degC,71.8,865,normal,VB-APR-A,routine route
+VT-0408-18C-DE-H,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,horizontal,vibration velocity,mm/s,2.53,822,normal,VB-APR-A,routine route
+VT-0408-18C-DE-V,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,vertical,vibration velocity,mm/s,2.77,822,normal,VB-APR-A,routine route
+VT-0408-18C-DE-A,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,axial,vibration velocity,mm/s,3.41,822,normal,VB-APR-A,routine route
+TT-0408-18C-fan_DE_bearing,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,not directional,bearing temperature,degC,63.8,822,normal,VB-APR-A,routine route
+VT-0408-18C-NDE-H,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,horizontal,vibration velocity,mm/s,2.51,822,normal,VB-APR-A,routine route
+VT-0408-18C-NDE-V,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,vertical,vibration velocity,mm/s,3.59,822,normal,VB-APR-A,routine route
+VT-0408-18C-NDE-A,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,axial,vibration velocity,mm/s,3.03,822,normal,VB-APR-A,routine route
+TT-0408-18C-fan_NDE_bearing,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,not directional,bearing temperature,degC,61.6,822,normal,VB-APR-A,routine route
+VT-0408-18C-motor-H,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,horizontal,vibration velocity,mm/s,3.06,822,normal,VB-APR-A,routine route
+VT-0408-18C-motor-V,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,vertical,vibration velocity,mm/s,2.53,822,normal,VB-APR-A,routine route
+VT-0408-18C-motor-A,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,axial,vibration velocity,mm/s,2.55,822,normal,VB-APR-A,routine route
+TT-0408-18C-motor_DE_bearing,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,not directional,bearing temperature,degC,67.0,822,normal,VB-APR-A,routine route
+VT-0408-18C-motor-H,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,horizontal,vibration velocity,mm/s,3.17,822,normal,VB-APR-A,routine route
+VT-0408-18C-motor-V,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,vertical,vibration velocity,mm/s,2.88,822,normal,VB-APR-A,routine route
+VT-0408-18C-motor-A,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,axial,vibration velocity,mm/s,2.99,822,normal,VB-APR-A,routine route
+TT-0408-18C-motor_NDE_bearing,2026-04-08,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,not directional,bearing temperature,degC,65.7,822,normal,VB-APR-A,routine route
+VT-0413-18A-DE-H,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,horizontal,vibration velocity,mm/s,5.32,910,normal,VB-APR-A,routine route
+VT-0413-18A-DE-V,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,vertical,vibration velocity,mm/s,4.88,910,normal,VB-APR-A,routine route
+VT-0413-18A-DE-A,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,axial,vibration velocity,mm/s,5.71,910,normal,VB-APR-A,routine route
+TT-0413-18A-fan_DE_bearing,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,not directional,bearing temperature,degC,81.3,910,normal,VB-APR-A,routine route
+VT-0413-18A-NDE-H,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,horizontal,vibration velocity,mm/s,5.28,910,normal,VB-APR-A,routine route
+VT-0413-18A-NDE-V,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,vertical,vibration velocity,mm/s,5.25,910,normal,VB-APR-A,routine route
+VT-0413-18A-NDE-A,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,axial,vibration velocity,mm/s,5.51,910,normal,VB-APR-A,routine route
+TT-0413-18A-fan_NDE_bearing,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,not directional,bearing temperature,degC,79.0,910,normal,VB-APR-A,routine route
+VT-0413-18A-motor-H,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,horizontal,vibration velocity,mm/s,5.27,910,normal,VB-APR-A,routine route
+VT-0413-18A-motor-V,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,vertical,vibration velocity,mm/s,5.85,910,normal,VB-APR-A,routine route
+VT-0413-18A-motor-A,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,axial,vibration velocity,mm/s,5.88,910,normal,VB-APR-A,routine route
+TT-0413-18A-motor_DE_bearing,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,not directional,bearing temperature,degC,76.6,910,normal,VB-APR-A,routine route
+VT-0413-18A-motor-H,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,horizontal,vibration velocity,mm/s,4.97,910,normal,VB-APR-A,routine route
+VT-0413-18A-motor-V,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,vertical,vibration velocity,mm/s,5.73,910,normal,VB-APR-A,routine route
+VT-0413-18A-motor-A,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,axial,vibration velocity,mm/s,5.95,910,normal,VB-APR-A,routine route
+TT-0413-18A-motor_NDE_bearing,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,not directional,bearing temperature,degC,81.0,910,normal,VB-APR-A,routine route
+VT-0413-18B-DE-H,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,horizontal,vibration velocity,mm/s,3.12,865,normal,VB-APR-A,routine route
+VT-0413-18B-DE-V,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,vertical,vibration velocity,mm/s,2.82,865,normal,VB-APR-A,routine route
+VT-0413-18B-DE-A,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,axial,vibration velocity,mm/s,8.6,865,review,VB-APR-A,routine route
+TT-0413-18B-fan_DE_bearing,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,not directional,bearing temperature,degC,73.5,865,normal,VB-APR-A,routine route
+VT-0413-18B-NDE-H,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,horizontal,vibration velocity,mm/s,3.7,865,normal,VB-APR-A,routine route
+VT-0413-18B-NDE-V,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,vertical,vibration velocity,mm/s,3.67,865,normal,VB-APR-A,routine route
+VT-0413-18B-NDE-A,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,axial,vibration velocity,mm/s,3.97,865,normal,VB-APR-A,routine route
+TT-0413-18B-fan_NDE_bearing,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,not directional,bearing temperature,degC,70.4,865,normal,VB-APR-A,routine route
+VT-0413-18B-motor-H,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,horizontal,vibration velocity,mm/s,3.91,865,normal,VB-APR-A,routine route
+VT-0413-18B-motor-V,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,vertical,vibration velocity,mm/s,3.08,865,normal,VB-APR-A,routine route
+VT-0413-18B-motor-A,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,axial,vibration velocity,mm/s,2.85,865,normal,VB-APR-A,routine route
+TT-0413-18B-motor_DE_bearing,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,not directional,bearing temperature,degC,72.8,865,normal,VB-APR-A,routine route
+VT-0413-18B-motor-H,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,horizontal,vibration velocity,mm/s,3.62,865,normal,VB-APR-A,routine route
+VT-0413-18B-motor-V,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,vertical,vibration velocity,mm/s,3.75,865,normal,VB-APR-A,routine route
+VT-0413-18B-motor-A,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,axial,vibration velocity,mm/s,2.91,865,normal,VB-APR-A,routine route
+TT-0413-18B-motor_NDE_bearing,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,not directional,bearing temperature,degC,68.8,865,normal,VB-APR-A,routine route
+VT-0413-18C-DE-H,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,horizontal,vibration velocity,mm/s,3.08,822,normal,VB-APR-A,routine route
+VT-0413-18C-DE-V,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,vertical,vibration velocity,mm/s,2.43,822,normal,VB-APR-A,routine route
+VT-0413-18C-DE-A,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,axial,vibration velocity,mm/s,2.76,822,normal,VB-APR-A,routine route
+TT-0413-18C-fan_DE_bearing,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,not directional,bearing temperature,degC,66.0,822,normal,VB-APR-A,routine route
+VT-0413-18C-NDE-H,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,horizontal,vibration velocity,mm/s,3.52,822,normal,VB-APR-A,routine route
+VT-0413-18C-NDE-V,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,vertical,vibration velocity,mm/s,3.25,822,normal,VB-APR-A,routine route
+VT-0413-18C-NDE-A,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,axial,vibration velocity,mm/s,2.85,822,normal,VB-APR-A,routine route
+TT-0413-18C-fan_NDE_bearing,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,not directional,bearing temperature,degC,64.6,822,normal,VB-APR-A,routine route
+VT-0413-18C-motor-H,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,horizontal,vibration velocity,mm/s,2.99,822,normal,VB-APR-A,routine route
+VT-0413-18C-motor-V,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,vertical,vibration velocity,mm/s,3.28,822,normal,VB-APR-A,routine route
+VT-0413-18C-motor-A,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,axial,vibration velocity,mm/s,3.59,822,normal,VB-APR-A,routine route
+TT-0413-18C-motor_DE_bearing,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,not directional,bearing temperature,degC,61.6,822,normal,VB-APR-A,routine route
+VT-0413-18C-motor-H,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,horizontal,vibration velocity,mm/s,3.51,822,normal,VB-APR-A,routine route
+VT-0413-18C-motor-V,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,vertical,vibration velocity,mm/s,3.35,822,normal,VB-APR-A,routine route
+VT-0413-18C-motor-A,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,axial,vibration velocity,mm/s,2.41,822,normal,VB-APR-A,routine route
+TT-0413-18C-motor_NDE_bearing,2026-04-13,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,not directional,bearing temperature,degC,63.4,822,normal,VB-APR-A,routine route
+VT-0414-18A-DE-H,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,horizontal,vibration velocity,mm/s,8.4,910,review,VB-APR-A,routine route
+VT-0414-18A-DE-V,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,vertical,vibration velocity,mm/s,5.02,910,normal,VB-APR-A,routine route
+VT-0414-18A-DE-A,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,axial,vibration velocity,mm/s,4.95,910,normal,VB-APR-A,routine route
+TT-0414-18A-fan_DE_bearing,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,not directional,bearing temperature,degC,92.0,910,review,VB-APR-A,routine route
+VT-0414-18A-NDE-H,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,horizontal,vibration velocity,mm/s,6.9,910,normal,VB-APR-A,routine route
+VT-0414-18A-NDE-V,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,vertical,vibration velocity,mm/s,5.3,910,normal,VB-APR-A,routine route
+VT-0414-18A-NDE-A,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,axial,vibration velocity,mm/s,4.88,910,normal,VB-APR-A,routine route
+TT-0414-18A-fan_NDE_bearing,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,not directional,bearing temperature,degC,81.8,910,normal,VB-APR-A,routine route
+VT-0414-18A-motor-H,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,horizontal,vibration velocity,mm/s,5.79,910,normal,VB-APR-A,routine route
+VT-0414-18A-motor-V,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,vertical,vibration velocity,mm/s,5.08,910,normal,VB-APR-A,routine route
+VT-0414-18A-motor-A,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,axial,vibration velocity,mm/s,5.79,910,normal,VB-APR-A,routine route
+TT-0414-18A-motor_DE_bearing,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,not directional,bearing temperature,degC,81.3,910,normal,VB-APR-A,routine route
+VT-0414-18A-motor-H,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,horizontal,vibration velocity,mm/s,5.41,910,normal,VB-APR-A,routine route
+VT-0414-18A-motor-V,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,vertical,vibration velocity,mm/s,4.86,910,normal,VB-APR-A,routine route
+VT-0414-18A-motor-A,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,axial,vibration velocity,mm/s,5.64,910,normal,VB-APR-A,routine route
+TT-0414-18A-motor_NDE_bearing,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,not directional,bearing temperature,degC,82.1,910,normal,VB-APR-A,routine route
+VT-0414-18B-DE-H,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,horizontal,vibration velocity,mm/s,3.86,865,normal,VB-APR-A,routine route
+VT-0414-18B-DE-V,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,vertical,vibration velocity,mm/s,3.94,865,normal,VB-APR-A,routine route
+VT-0414-18B-DE-A,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,axial,vibration velocity,mm/s,2.95,865,normal,VB-APR-A,routine route
+TT-0414-18B-fan_DE_bearing,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,not directional,bearing temperature,degC,73.8,865,normal,VB-APR-A,routine route
+VT-0414-18B-NDE-H,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,horizontal,vibration velocity,mm/s,2.87,865,normal,VB-APR-A,routine route
+VT-0414-18B-NDE-V,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,vertical,vibration velocity,mm/s,3.2,865,normal,VB-APR-A,routine route
+VT-0414-18B-NDE-A,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,axial,vibration velocity,mm/s,3.42,865,normal,VB-APR-A,routine route
+TT-0414-18B-fan_NDE_bearing,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,not directional,bearing temperature,degC,71.3,865,normal,VB-APR-A,routine route
+VT-0414-18B-motor-H,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,horizontal,vibration velocity,mm/s,3.41,865,normal,VB-APR-A,routine route
+VT-0414-18B-motor-V,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,vertical,vibration velocity,mm/s,3.88,865,normal,VB-APR-A,routine route
+VT-0414-18B-motor-A,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,axial,vibration velocity,mm/s,3.72,865,normal,VB-APR-A,routine route
+TT-0414-18B-motor_DE_bearing,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,not directional,bearing temperature,degC,72.9,865,normal,VB-APR-A,routine route
+VT-0414-18B-motor-H,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,horizontal,vibration velocity,mm/s,3.6,865,normal,VB-APR-A,routine route
+VT-0414-18B-motor-V,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,vertical,vibration velocity,mm/s,3.32,865,normal,VB-APR-A,routine route
+VT-0414-18B-motor-A,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,axial,vibration velocity,mm/s,2.78,865,normal,VB-APR-A,routine route
+TT-0414-18B-motor_NDE_bearing,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,not directional,bearing temperature,degC,71.4,865,normal,VB-APR-A,routine route
+VT-0414-18C-DE-H,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,horizontal,vibration velocity,mm/s,3.52,822,normal,VB-APR-A,routine route
+VT-0414-18C-DE-V,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,vertical,vibration velocity,mm/s,2.59,822,normal,VB-APR-A,routine route
+VT-0414-18C-DE-A,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,axial,vibration velocity,mm/s,3.6,822,normal,VB-APR-A,routine route
+TT-0414-18C-fan_DE_bearing,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,not directional,bearing temperature,degC,61.6,822,normal,VB-APR-A,routine route
+VT-0414-18C-NDE-H,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,horizontal,vibration velocity,mm/s,2.85,822,normal,VB-APR-A,routine route
+VT-0414-18C-NDE-V,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,vertical,vibration velocity,mm/s,3.29,822,normal,VB-APR-A,routine route
+VT-0414-18C-NDE-A,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,axial,vibration velocity,mm/s,3.24,822,normal,VB-APR-A,routine route
+TT-0414-18C-fan_NDE_bearing,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,not directional,bearing temperature,degC,65.8,822,normal,VB-APR-A,routine route
+VT-0414-18C-motor-H,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,horizontal,vibration velocity,mm/s,2.7,822,normal,VB-APR-A,routine route
+VT-0414-18C-motor-V,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,vertical,vibration velocity,mm/s,2.66,822,normal,VB-APR-A,routine route
+VT-0414-18C-motor-A,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,axial,vibration velocity,mm/s,2.52,822,normal,VB-APR-A,routine route
+TT-0414-18C-motor_DE_bearing,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,not directional,bearing temperature,degC,66.3,822,normal,VB-APR-A,routine route
+VT-0414-18C-motor-H,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,horizontal,vibration velocity,mm/s,2.37,822,normal,VB-APR-A,routine route
+VT-0414-18C-motor-V,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,vertical,vibration velocity,mm/s,2.51,822,normal,VB-APR-A,routine route
+VT-0414-18C-motor-A,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,axial,vibration velocity,mm/s,3.25,822,normal,VB-APR-A,routine route
+TT-0414-18C-motor_NDE_bearing,2026-04-14,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,not directional,bearing temperature,degC,64.8,822,normal,VB-APR-A,routine route
+VT-0418-18A-DE-H,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,horizontal,vibration velocity,mm/s,4.77,910,normal,VB-APR-A,routine route
+VT-0418-18A-DE-V,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,vertical,vibration velocity,mm/s,5.28,910,normal,VB-APR-A,routine route
+VT-0418-18A-DE-A,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,axial,vibration velocity,mm/s,5.91,910,normal,VB-APR-A,routine route
+TT-0418-18A-fan_DE_bearing,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,fan DE bearing,not directional,bearing temperature,degC,79.3,910,normal,VB-APR-A,routine route
+VT-0418-18A-NDE-H,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,horizontal,vibration velocity,mm/s,5.09,910,normal,VB-APR-A,routine route
+VT-0418-18A-NDE-V,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,vertical,vibration velocity,mm/s,4.92,910,normal,VB-APR-A,routine route
+VT-0418-18A-NDE-A,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,axial,vibration velocity,mm/s,5.37,910,normal,VB-APR-A,routine route
+TT-0418-18A-fan_NDE_bearing,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,fan NDE bearing,not directional,bearing temperature,degC,77.3,910,normal,VB-APR-A,routine route
+VT-0418-18A-motor-H,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,horizontal,vibration velocity,mm/s,5.09,910,normal,VB-APR-A,routine route
+VT-0418-18A-motor-V,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,vertical,vibration velocity,mm/s,4.83,910,normal,VB-APR-A,routine route
+VT-0418-18A-motor-A,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,axial,vibration velocity,mm/s,5.51,910,normal,VB-APR-A,routine route
+TT-0418-18A-motor_DE_bearing,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,motor DE bearing,not directional,bearing temperature,degC,81.5,910,normal,VB-APR-A,routine route
+VT-0418-18A-motor-H,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,horizontal,vibration velocity,mm/s,5.38,910,normal,VB-APR-A,routine route
+VT-0418-18A-motor-V,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,vertical,vibration velocity,mm/s,5.52,910,normal,VB-APR-A,routine route
+VT-0418-18A-motor-A,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,axial,vibration velocity,mm/s,5.12,910,normal,VB-APR-A,routine route
+TT-0418-18A-motor_NDE_bearing,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,motor NDE bearing,not directional,bearing temperature,degC,82.9,910,normal,VB-APR-A,routine route
+VT-0418-18B-DE-H,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,horizontal,vibration velocity,mm/s,3.11,865,normal,VB-APR-A,routine route
+VT-0418-18B-DE-V,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,vertical,vibration velocity,mm/s,3.9,865,normal,VB-APR-A,routine route
+VT-0418-18B-DE-A,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,axial,vibration velocity,mm/s,2.77,865,normal,VB-APR-A,routine route
+TT-0418-18B-fan_DE_bearing,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,not directional,bearing temperature,degC,71.5,865,normal,VB-APR-A,routine route
+VT-0418-18B-NDE-H,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,horizontal,vibration velocity,mm/s,3.84,865,normal,VB-APR-A,routine route
+VT-0418-18B-NDE-V,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,vertical,vibration velocity,mm/s,3.46,865,normal,VB-APR-A,routine route
+VT-0418-18B-NDE-A,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,axial,vibration velocity,mm/s,3.02,865,normal,VB-APR-A,routine route
+TT-0418-18B-fan_NDE_bearing,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,fan NDE bearing,not directional,bearing temperature,degC,67.8,865,normal,VB-APR-A,routine route
+VT-0418-18B-motor-H,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,horizontal,vibration velocity,mm/s,3.99,865,normal,VB-APR-A,routine route
+VT-0418-18B-motor-V,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,vertical,vibration velocity,mm/s,3.99,865,normal,VB-APR-A,routine route
+VT-0418-18B-motor-A,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,axial,vibration velocity,mm/s,3.05,865,normal,VB-APR-A,routine route
+TT-0418-18B-motor_DE_bearing,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,motor DE bearing,not directional,bearing temperature,degC,69.6,865,normal,VB-APR-A,routine route
+VT-0418-18B-motor-H,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,horizontal,vibration velocity,mm/s,3.79,865,normal,VB-APR-A,routine route
+VT-0418-18B-motor-V,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,vertical,vibration velocity,mm/s,3.83,865,normal,VB-APR-A,routine route
+VT-0418-18B-motor-A,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,axial,vibration velocity,mm/s,2.79,865,normal,VB-APR-A,routine route
+TT-0418-18B-motor_NDE_bearing,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,motor NDE bearing,not directional,bearing temperature,degC,70.6,865,normal,VB-APR-A,routine route
+VT-0418-18C-DE-H,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,horizontal,vibration velocity,mm/s,2.66,822,normal,VB-APR-A,routine route
+VT-0418-18C-DE-V,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,vertical,vibration velocity,mm/s,2.45,822,normal,VB-APR-A,routine route
+VT-0418-18C-DE-A,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,axial,vibration velocity,mm/s,3.22,822,normal,VB-APR-A,routine route
+TT-0418-18C-fan_DE_bearing,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,fan DE bearing,not directional,bearing temperature,degC,65.2,822,normal,VB-APR-A,routine route
+VT-0418-18C-NDE-H,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,horizontal,vibration velocity,mm/s,2.61,822,normal,VB-APR-A,routine route
+VT-0418-18C-NDE-V,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,vertical,vibration velocity,mm/s,3.3,822,normal,VB-APR-A,routine route
+VT-0418-18C-NDE-A,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,axial,vibration velocity,mm/s,2.75,822,normal,VB-APR-A,routine route
+TT-0418-18C-fan_NDE_bearing,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,fan NDE bearing,not directional,bearing temperature,degC,63.5,822,normal,VB-APR-A,routine route
+VT-0418-18C-motor-H,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,horizontal,vibration velocity,mm/s,2.72,822,normal,VB-APR-A,routine route
+VT-0418-18C-motor-V,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,vertical,vibration velocity,mm/s,2.6,822,normal,VB-APR-A,routine route
+VT-0418-18C-motor-A,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,axial,vibration velocity,mm/s,3.4,822,normal,VB-APR-A,routine route
+TT-0418-18C-motor_DE_bearing,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,motor DE bearing,not directional,bearing temperature,degC,64.0,822,normal,VB-APR-A,routine route
+VT-0418-18C-motor-H,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,horizontal,vibration velocity,mm/s,3.52,822,normal,VB-APR-A,routine route
+VT-0418-18C-motor-V,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,vertical,vibration velocity,mm/s,3.21,822,normal,VB-APR-A,routine route
+VT-0418-18C-motor-A,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,axial,vibration velocity,mm/s,3.02,822,normal,VB-APR-A,routine route
+TT-0418-18C-motor_NDE_bearing,2026-04-18,FAN-BLR-18C,MTR-BLR-18C,motor NDE bearing,not directional,bearing temperature,degC,68.2,822,normal,VB-APR-A,routine route
+VT-0413-18B-DE-A-DUP,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,fan DE bearing,axial,vibration velocity,mm/s,8.6,865,review,VB-APR-A,repeat upload from route collector

@@ -1,0 +1,43 @@
+reading_id,inspection_date,fan_tag,motor_tag,component,measurement_type,plane_or_location,unit,value,instrument,technician,repeat_number,notes
+AL-001,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,belt drive,belt static tension average,span 1,N,74.0,Sonic tension meter ST-8,Rowe,1,after belt installation
+AL-002,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,belt drive,deflection force,span 1,N,28.0,spring gauge,Rowe,1,manual deflection check
+AL-003,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,parallel offset,face A,mm,2.4,laser alignment kit,Rowe,1,exceeds vendor max 1.5 mm
+AL-004,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,angular offset,face A,deg,0.34,laser alignment kit,Rowe,1,angle after adjustment
+AL-005,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,fan shaft,shaft runout,fan shaft coupling end,mm,0.12,dial indicator,Rowe,1,exceeds vendor max 0.08 mm
+AL-006,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,motor shaft,shaft runout,motor shaft drive end,mm,0.05,dial indicator,Rowe,1,within limit
+AL-007,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,belt drive,fan shaft speed,tachometer,rpm,912.0,optical tachometer,Singh,1,commissioning reading
+AL-008,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,motor,motor speed,tachometer,rpm,1464.0,optical tachometer,Singh,1,loaded run
+AL-009,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,belt drive,belt static tension average,span 1,N,61.0,Sonic tension meter ST-8,Dawson,1,after 24 h run
+AL-010,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,parallel offset,face A,mm,2.1,laser alignment kit,Dawson,1,still above limit
+AL-011,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,belt drive,belt static tension average,span 1,N,69.0,Sonic tension meter ST-8,Singh,1,baseline
+AL-012,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,pulley alignment,parallel offset,face A,mm,1.1,laser alignment kit,Singh,1,within limit
+AL-013,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,pulley alignment,parallel offset,face A,mm,1.76,field instrument,Singh,1,additional inspection route
+AL-014,2026-04-15,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,shaft runout,face A,mm,0.04,field instrument,Dawson,1,additional inspection route
+AL-015,2026-04-16,FAN-BLR-18B,MTR-BLR-18B,belt drive,fan shaft speed,face A,rpm,868.75,field instrument,Rowe,1,additional inspection route
+AL-016,2026-04-17,FAN-BLR-18A,MTR-BLR-18A,belt drive,belt static tension average,span 1,N,62.76,field instrument,Singh,1,additional inspection route
+AL-017,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,pulley alignment,parallel offset,face A,mm,2.06,field instrument,Dawson,1,additional inspection route
+AL-018,2026-04-10,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,shaft runout,face A,mm,0.56,field instrument,Rowe,1,additional inspection route
+AL-019,2026-04-11,FAN-BLR-18B,MTR-BLR-18B,belt drive,fan shaft speed,face A,rpm,862.39,field instrument,Singh,1,additional inspection route
+AL-020,2026-04-12,FAN-BLR-18A,MTR-BLR-18A,belt drive,belt static tension average,span 1,N,63.08,field instrument,Dawson,1,additional inspection route
+AL-021,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,pulley alignment,parallel offset,face A,mm,2.08,field instrument,Rowe,1,additional inspection route
+AL-022,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,shaft runout,face A,mm,0.16,field instrument,Singh,1,additional inspection route
+AL-023,2026-04-15,FAN-BLR-18B,MTR-BLR-18B,belt drive,fan shaft speed,face A,rpm,876.2,field instrument,Dawson,1,additional inspection route
+AL-024,2026-04-16,FAN-BLR-18A,MTR-BLR-18A,belt drive,belt static tension average,span 1,N,67.73,field instrument,Rowe,1,additional inspection route
+AL-025,2026-04-17,FAN-BLR-18B,MTR-BLR-18B,pulley alignment,parallel offset,face A,mm,2.04,field instrument,Singh,1,additional inspection route
+AL-026,2026-04-18,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,shaft runout,face A,mm,0.5,field instrument,Dawson,1,additional inspection route
+AL-027,2026-04-10,FAN-BLR-18B,MTR-BLR-18B,belt drive,fan shaft speed,face A,rpm,856.65,field instrument,Rowe,1,additional inspection route
+AL-028,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,belt drive,belt static tension average,span 1,N,66.01,field instrument,Singh,1,additional inspection route
+AL-029,2026-04-12,FAN-BLR-18B,MTR-BLR-18B,pulley alignment,parallel offset,face A,mm,1.79,field instrument,Dawson,1,additional inspection route
+AL-030,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,shaft runout,face A,mm,0.13,field instrument,Rowe,1,additional inspection route
+AL-031,2026-04-14,FAN-BLR-18B,MTR-BLR-18B,belt drive,fan shaft speed,face A,rpm,875.3,field instrument,Singh,1,additional inspection route
+AL-032,2026-04-15,FAN-BLR-18A,MTR-BLR-18A,belt drive,belt static tension average,span 1,N,64.52,field instrument,Dawson,1,additional inspection route
+AL-033,2026-04-16,FAN-BLR-18B,MTR-BLR-18B,pulley alignment,parallel offset,face A,mm,1.68,field instrument,Rowe,1,additional inspection route
+AL-034,2026-04-17,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,shaft runout,face A,mm,0.12,field instrument,Singh,1,additional inspection route
+AL-035,2026-04-18,FAN-BLR-18B,MTR-BLR-18B,belt drive,fan shaft speed,face A,rpm,856.63,field instrument,Dawson,1,additional inspection route
+AL-036,2026-04-10,FAN-BLR-18A,MTR-BLR-18A,belt drive,belt static tension average,span 1,N,71.76,field instrument,Rowe,1,additional inspection route
+AL-037,2026-04-11,FAN-BLR-18B,MTR-BLR-18B,pulley alignment,parallel offset,face A,mm,1.66,field instrument,Singh,1,additional inspection route
+AL-038,2026-04-12,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,shaft runout,face A,mm,0.34,field instrument,Dawson,1,additional inspection route
+AL-039,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,belt drive,fan shaft speed,face A,rpm,856.01,field instrument,Rowe,1,additional inspection route
+AL-040,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,belt drive,belt static tension average,span 1,N,71.74,field instrument,Singh,1,additional inspection route
+AL-041,2026-04-15,FAN-BLR-18B,MTR-BLR-18B,pulley alignment,parallel offset,face A,mm,1.98,field instrument,Dawson,1,additional inspection route
+AL-042,2026-04-16,FAN-BLR-18A,MTR-BLR-18A,pulley alignment,shaft runout,face A,mm,0.54,field instrument,Rowe,1,additional inspection route

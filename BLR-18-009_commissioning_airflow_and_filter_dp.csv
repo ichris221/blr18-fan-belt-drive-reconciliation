@@ -1,0 +1,70 @@
+test_id,test_date,fan_tag,motor_tag,operating_state,component,item_description,unit,value,test_method,observer,notes
+CM-001,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,42100.0,stack traverse 8 point,Singh,first post-belt run
+CM-002,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,318.0,digital manometer,Singh,above vendor review level
+CM-003,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,65.0,local scale,Singh,position after smoke test
+CM-004,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,912.0,optical tachometer,Singh,same as alignment sheet
+CM-005,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,motor speed,rpm,1464.0,optical tachometer,Singh,same as alignment sheet
+CM-006,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,loaded,bearing,fan DE bearing temperature,degC,88.0,infrared thermometer,Singh,initial run
+CM-007,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,41480.0,stack traverse 8 point,Dawson,lower than design
+CM-008,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,342.0,digital manometer,Dawson,rising DP
+CM-009,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,loaded,closeout,commissioning closeout reference,text,,Dawson,closeout number not assigned,
+CM-010,2026-04-13 20:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,62.3,field log,Dawson,trend record
+CM-011,2026-04-13 22:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,913.7,field log,Eaton,trend record
+CM-012,2026-04-14 00:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,42372.4,field log,Singh,trend record
+CM-013,2026-04-14 02:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,314.9,field log,Dawson,trend record
+CM-014,2026-04-14 04:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,66.1,field log,Eaton,trend record
+CM-015,2026-04-14 06:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,910.2,field log,Singh,trend record
+CM-016,2026-04-14 08:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,42201.4,field log,Dawson,trend record
+CM-017,2026-04-14 10:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,340.6,field log,Eaton,trend record
+CM-018,2026-04-14 12:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,67.0,field log,Singh,trend record
+CM-019,2026-04-14 14:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,910.3,field log,Dawson,trend record
+CM-020,2026-04-14 16:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,41810.7,field log,Eaton,trend record
+CM-021,2026-04-14 18:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,345.6,field log,Singh,trend record
+CM-022,2026-04-14 20:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,63.4,field log,Dawson,trend record
+CM-023,2026-04-14 22:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,911.7,field log,Eaton,trend record
+CM-024,2026-04-15 00:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,42001.5,field log,Singh,trend record
+CM-025,2026-04-15 02:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,316.2,field log,Dawson,trend record
+CM-026,2026-04-15 04:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,65.2,field log,Eaton,trend record
+CM-027,2026-04-15 06:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,908.2,field log,Singh,trend record
+CM-028,2026-04-15 08:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,42058.2,field log,Dawson,trend record
+CM-029,2026-04-15 10:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,331.6,field log,Eaton,trend record
+CM-030,2026-04-15 12:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,67.1,field log,Singh,trend record
+CM-031,2026-04-15 14:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,911.9,field log,Dawson,trend record
+CM-032,2026-04-15 16:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,41776.7,field log,Eaton,trend record
+CM-033,2026-04-15 18:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,312.1,field log,Singh,trend record
+CM-034,2026-04-15 20:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,63.1,field log,Dawson,trend record
+CM-035,2026-04-15 22:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,908.5,field log,Eaton,trend record
+CM-036,2026-04-16 00:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,41868.5,field log,Singh,trend record
+CM-037,2026-04-16 02:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,317.2,field log,Dawson,trend record
+CM-038,2026-04-16 04:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,67.7,field log,Eaton,trend record
+CM-039,2026-04-16 06:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,914.6,field log,Singh,trend record
+CM-040,2026-04-16 08:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,42605.9,field log,Dawson,trend record
+CM-041,2026-04-16 10:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,322.6,field log,Eaton,trend record
+CM-042,2026-04-16 12:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,63.2,field log,Singh,trend record
+CM-043,2026-04-16 14:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,912.7,field log,Dawson,trend record
+CM-044,2026-04-16 16:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,42336.0,field log,Eaton,trend record
+CM-045,2026-04-16 18:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,347.7,field log,Singh,trend record
+CM-046,2026-04-16 20:00,FAN-BLR-18A,MTR-BLR-18A,loaded,damper,damper position,percent open,63.4,field log,Dawson,trend record
+CM-047,2026-04-16 22:00,FAN-BLR-18A,MTR-BLR-18A,loaded,belt drive,fan shaft speed,rpm,914.6,field log,Eaton,trend record
+CM-048,2026-04-17 00:00,FAN-BLR-18A,MTR-BLR-18A,loaded,airflow station,airflow traverse average,m3/h,42652.8,field log,Singh,trend record
+CM-049,2026-04-17 02:00,FAN-BLR-18A,MTR-BLR-18A,loaded,filter bank,filter differential pressure,Pa,317.7,field log,Dawson,trend record
+CM-050,2026-04-17 04:00,FAN-BLR-18B,MTR-BLR-18B,loaded,damper,damper position,percent open,70.1,field log,Eaton,trend record
+CM-051,2026-04-17 06:00,FAN-BLR-18B,MTR-BLR-18B,loaded,belt drive,fan shaft speed,rpm,860.1,field log,Singh,trend record
+CM-052,2026-04-17 08:00,FAN-BLR-18B,MTR-BLR-18B,loaded,airflow station,airflow traverse average,m3/h,36805.4,field log,Dawson,trend record
+CM-053,2026-04-17 10:00,FAN-BLR-18B,MTR-BLR-18B,loaded,filter bank,filter differential pressure,Pa,194.8,field log,Eaton,trend record
+CM-054,2026-04-17 12:00,FAN-BLR-18B,MTR-BLR-18B,loaded,damper,damper position,percent open,71.7,field log,Singh,trend record
+CM-055,2026-04-17 14:00,FAN-BLR-18B,MTR-BLR-18B,loaded,belt drive,fan shaft speed,rpm,866.6,field log,Dawson,trend record
+CM-056,2026-04-17 16:00,FAN-BLR-18B,MTR-BLR-18B,loaded,airflow station,airflow traverse average,m3/h,36997.3,field log,Eaton,trend record
+CM-057,2026-04-17 18:00,FAN-BLR-18B,MTR-BLR-18B,loaded,filter bank,filter differential pressure,Pa,234.3,field log,Singh,trend record
+CM-058,2026-04-17 20:00,FAN-BLR-18B,MTR-BLR-18B,loaded,damper,damper position,percent open,67.4,field log,Dawson,trend record
+CM-059,2026-04-17 22:00,FAN-BLR-18B,MTR-BLR-18B,loaded,belt drive,fan shaft speed,rpm,867.8,field log,Eaton,trend record
+CM-060,2026-04-18 00:00,FAN-BLR-18B,MTR-BLR-18B,loaded,airflow station,airflow traverse average,m3/h,36847.7,field log,Singh,trend record
+CM-061,2026-04-18 02:00,FAN-BLR-18B,MTR-BLR-18B,loaded,filter bank,filter differential pressure,Pa,239.4,field log,Dawson,trend record
+CM-062,2026-04-18 04:00,FAN-BLR-18B,MTR-BLR-18B,loaded,damper,damper position,percent open,72.4,field log,Eaton,trend record
+CM-063,2026-04-18 06:00,FAN-BLR-18B,MTR-BLR-18B,loaded,belt drive,fan shaft speed,rpm,863.8,field log,Singh,trend record
+CM-064,2026-04-18 08:00,FAN-BLR-18B,MTR-BLR-18B,loaded,airflow station,airflow traverse average,m3/h,37028.7,field log,Dawson,trend record
+CM-065,2026-04-18 10:00,FAN-BLR-18B,MTR-BLR-18B,loaded,filter bank,filter differential pressure,Pa,202.0,field log,Eaton,trend record
+CM-066,2026-04-18 12:00,FAN-BLR-18B,MTR-BLR-18B,loaded,damper,damper position,percent open,72.8,field log,Singh,trend record
+CM-067,2026-04-18 14:00,FAN-BLR-18B,MTR-BLR-18B,loaded,belt drive,fan shaft speed,rpm,865.7,field log,Dawson,trend record
+CM-068,2026-04-18 16:00,FAN-BLR-18B,MTR-BLR-18B,loaded,airflow station,airflow traverse average,m3/h,36974.4,field log,Eaton,trend record
+CM-069,2026-04-18 18:00,FAN-BLR-18B,MTR-BLR-18B,loaded,filter bank,filter differential pressure,Pa,219.3,field log,Singh,trend record

@@ -1,0 +1,73 @@
+work_order,service_date,fan_tag,motor_tag,component,task_code,item_description,unit,recorded_value,technician,shift,status,notes
+WO-68102,2026-03-28,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-FLT,filter differential pressure,Pa,248,Dawson,day,closed,pre-outage reading
+WO-68102,2026-03-28,FAN-BLR-18A,MTR-BLR-18A,fan drive end bearing,PM-TEMP,bearing temperature DE,degC,82.0,Dawson,day,closed,warm but below register limit
+WO-68102,2026-03-28,FAN-BLR-18A,MTR-BLR-18A,guard,PM-GRD,guard fitted,text,yes,Dawson,day,closed,guard secure
+WO-68124,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,belt drive,BELT-PART,belt part number,part,XPB-1900,Rowe,day,closed,belt set changed
+WO-68124,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,belt drive,BELT-QTY,belt quantity,nr,3,Rowe,day,closed,matched set installed
+WO-68124,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,belt drive,BELT-TEN,belt static tension average,N,72.0,Rowe,day,closed,after 20 minute run-in
+WO-68124,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,belt drive,FAN-SPD,fan shaft speed,rpm,906.0,Rowe,day,closed,tach reading after belt change
+WO-68124,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,motor foot,MTR-TORQ,motor base bolt torque,Nm,128.0,Rowe,day,closed,paint marked after torque
+WO-68147,2026-04-12,FAN-BLR-18A,MTR-BLR-18A,fan bearing,LUBE-QTY,DE bearing grease addition,g,18.0,Eaton,night,closed,grease purged clean
+WO-68147,2026-04-12,FAN-BLR-18A,MTR-BLR-18A,fan bearing,LUBE-QTY,NDE bearing grease addition,g,16.0,Eaton,night,closed,slight dark purge
+WO-68158,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,airflow station,AIRFLOW,airflow after belt change,m3/h,41950.0,Singh,day,closed,below design target
+WO-68158,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,filter bank,FILTER-DP,filter differential pressure,Pa,312.0,Singh,day,closed,after new belt installation
+WO-68158,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,damper,DAMPER,damper position,percent open,65.0,Singh,day,closed,operator set after smoke test
+WO-68158,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,permit,PERMIT,LOTO permit reference,text,,Singh,day,closed,permit number not entered in CMMS closeout
+WO-68171,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan drive end bearing,PM-TEMP,bearing temperature DE,degC,92.0,Dawson,day,closed,exceeds vendor review threshold
+WO-68171,2026-04-14,FAN-BLR-18A,MTR-BLR-18A,fan drive end bearing,VIB,vibration velocity horizontal,mm/s,8.4,Dawson,day,closed,route note says repeat route requested
+WO-68200,2026-03-20,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43080,Dawson,day,closed,routine trend row
+WO-68200,2026-03-20,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,250,Dawson,day,closed,routine trend row
+WO-68200,2026-03-20,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36080,Dawson,day,closed,routine trend row
+WO-68200,2026-03-20,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,210,Dawson,day,closed,routine trend row
+WO-68201,2026-03-22,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43340,Eaton,night,closed,routine trend row
+WO-68201,2026-03-22,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,254,Eaton,night,closed,routine trend row
+WO-68201,2026-03-22,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36340,Eaton,night,closed,routine trend row
+WO-68201,2026-03-22,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,214,Eaton,night,closed,routine trend row
+WO-68202,2026-03-24,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43600,Singh,day,closed,routine trend row
+WO-68202,2026-03-24,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,258,Singh,day,closed,routine trend row
+WO-68202,2026-03-24,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36600,Singh,day,closed,routine trend row
+WO-68202,2026-03-24,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,218,Singh,day,closed,routine trend row
+WO-68203,2026-03-26,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43860,Rowe,night,closed,routine trend row
+WO-68203,2026-03-26,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,262,Rowe,night,closed,routine trend row
+WO-68203,2026-03-26,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36860,Rowe,night,closed,routine trend row
+WO-68203,2026-03-26,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,222,Rowe,night,closed,routine trend row
+WO-68204,2026-03-28,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,44120,Dawson,day,closed,routine trend row
+WO-68204,2026-03-28,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,266,Dawson,day,closed,routine trend row
+WO-68204,2026-03-28,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,37120,Dawson,day,closed,routine trend row
+WO-68204,2026-03-28,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,226,Dawson,day,closed,routine trend row
+WO-68205,2026-03-30,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43080,Eaton,night,closed,routine trend row
+WO-68205,2026-03-30,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,270,Eaton,night,closed,routine trend row
+WO-68205,2026-03-30,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36080,Eaton,night,closed,routine trend row
+WO-68205,2026-03-30,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,230,Eaton,night,closed,routine trend row
+WO-68206,2026-04-01,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43340,Singh,day,closed,routine trend row
+WO-68206,2026-04-01,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,274,Singh,day,closed,routine trend row
+WO-68206,2026-04-01,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36340,Singh,day,closed,routine trend row
+WO-68206,2026-04-01,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,234,Singh,day,closed,routine trend row
+WO-68207,2026-04-03,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43600,Rowe,night,closed,routine trend row
+WO-68207,2026-04-03,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,278,Rowe,night,closed,routine trend row
+WO-68207,2026-04-03,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36600,Rowe,night,closed,routine trend row
+WO-68207,2026-04-03,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,238,Rowe,night,closed,routine trend row
+WO-68208,2026-04-05,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43860,Dawson,day,closed,routine trend row
+WO-68208,2026-04-05,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,282,Dawson,day,closed,routine trend row
+WO-68208,2026-04-05,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36860,Dawson,day,closed,routine trend row
+WO-68208,2026-04-05,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,242,Dawson,day,closed,routine trend row
+WO-68209,2026-04-07,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,44120,Eaton,night,closed,routine trend row
+WO-68209,2026-04-07,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,316,Eaton,night,closed,routine trend row
+WO-68209,2026-04-07,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,37120,Eaton,night,closed,routine trend row
+WO-68209,2026-04-07,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,246,Eaton,night,closed,routine trend row
+WO-68210,2026-04-09,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43080,Singh,day,closed,routine trend row
+WO-68210,2026-04-09,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,320,Singh,day,closed,routine trend row
+WO-68210,2026-04-09,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36080,Singh,day,closed,routine trend row
+WO-68210,2026-04-09,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,250,Singh,day,closed,routine trend row
+WO-68211,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43340,Rowe,night,closed,routine trend row
+WO-68211,2026-04-11,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,324,Rowe,night,closed,routine trend row
+WO-68211,2026-04-11,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36340,Rowe,night,closed,routine trend row
+WO-68211,2026-04-11,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,254,Rowe,night,closed,routine trend row
+WO-68212,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43600,Dawson,day,closed,routine trend row
+WO-68212,2026-04-13,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,328,Dawson,day,closed,routine trend row
+WO-68212,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36600,Dawson,day,closed,routine trend row
+WO-68212,2026-04-13,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,258,Dawson,day,closed,routine trend row
+WO-68213,2026-04-15,FAN-BLR-18A,MTR-BLR-18A,airflow station,PM-AIR,airflow spot check,m3/h,43860,Eaton,night,closed,routine trend row
+WO-68213,2026-04-15,FAN-BLR-18A,MTR-BLR-18A,filter bank,PM-DP,filter differential pressure,Pa,332,Eaton,night,closed,routine trend row
+WO-68213,2026-04-15,FAN-BLR-18B,MTR-BLR-18B,airflow station,PM-AIR,airflow spot check,m3/h,36860,Eaton,night,closed,routine trend row
+WO-68213,2026-04-15,FAN-BLR-18B,MTR-BLR-18B,filter bank,PM-DP,filter differential pressure,Pa,262,Eaton,night,closed,routine trend row
